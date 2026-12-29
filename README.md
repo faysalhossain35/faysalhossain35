@@ -1,5 +1,5 @@
 
-# Hi there, I'm Faysal Hossain! 👋
+<h1 align="center">Hi 👋, I'm Faysal Hossain!</h1>
 
 ### 🚀 Flutter Developer | ML/DL Engineer | Computer Vision Enthusiast
 
@@ -21,6 +21,11 @@ I'm a passionate developer interested in building beautiful, scalable mobile app
   <img src="https://skillicons.dev/icons?i=c,cpp,python,dart" />
 </p>
 
+#### 🌐 Web Development Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
 #### 📱 Frameworks & Technologies
 <p>
   <img src="https://skillicons.dev/icons?i=flutter,tensorflow" />
@@ -29,6 +34,7 @@ I'm a passionate developer interested in building beautiful, scalable mobile app
 <h3 align="left">📊 Data Science, Machine Learning & AI</h3>
 
 <p align="left">
+   <img src="https://skillicons.dev/icons?i=sklearn" alt="ScikitLearn" width="45" height="45" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="45" height="45"/>
@@ -42,7 +48,7 @@ I'm a passionate developer interested in building beautiful, scalable mobile app
 
 #### 🔧 Tools & Development Environment
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,jupyter,git,github,anaconda,firebase,figma" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,anaconda,firebase,postman,figma,matlab" />
 </p>
 
 ---
