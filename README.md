@@ -32,8 +32,9 @@ I'm a passionate developer interested in building beautiful, scalable mobile app
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg"
      alt="Keras" width="45" height="45"/>
 </p>
-  
-<h3 align="left">📊 Data Science, Machine Learning & AI</h3>
+
+
+#### 📊 Data Science, Machine Learning & AI
 
 <p align="left">
    <img src="https://skillicons.dev/icons?i=sklearn" alt="ScikitLearn" width="45" height="45" />
