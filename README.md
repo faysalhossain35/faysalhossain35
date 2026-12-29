@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Faysal Hossain!</h1>
+<h1 align="center">Hi 👋, I'm Faysal Hossain</h1>
 
 ### 🚀 Flutter Developer | ML/DL Engineer | Computer Vision Enthusiast
 
@@ -29,6 +29,8 @@ I'm a passionate developer interested in building beautiful, scalable mobile app
 #### 📱 Frameworks & Technologies
 <p>
   <img src="https://skillicons.dev/icons?i=flutter,tensorflow" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/keras/keras-original.svg"
+     alt="Keras" width="45" height="45"/>
 </p>
   
 <h3 align="left">📊 Data Science, Machine Learning & AI</h3>
@@ -90,13 +92,27 @@ I'm a passionate developer interested in building beautiful, scalable mobile app
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://github.com/faysalhossain35">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <!-- GitHub -->
+  <a href="https://github.com/faysalhossain35" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="https://www.linkedin.com/in/faysal-hossain-b6902982/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/faysal-hossain-b6902982/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <!-- X (Twitter) -->
+  <a href="https://x.com/FEee35" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
+  </a>
+
+  <!-- Facebook -->
+  <a href="https://www.facebook.com/faysalhossain.sunny" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/>
   </a>
 </p>
+
 
 ---
 
