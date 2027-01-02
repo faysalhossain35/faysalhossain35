@@ -93,10 +93,6 @@ I'm a passionate developer interested in building beautiful, scalable mobile app
 ### 🤝 Connect With Me
 
 <p align="left">
-  <!-- GitHub -->
-  <a href="https://github.com/faysalhossain35" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
 
   <!-- LinkedIn -->
   <a href="https://www.linkedin.com/in/faysal-hossain-b6902982/" target="_blank">
